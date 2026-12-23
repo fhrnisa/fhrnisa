@@ -12,6 +12,7 @@ Besides designing, I also enjoy exploring front-end development, AI-powered tool
 * 🎯 Design System & Components
 * 💻 Front-End Development (HTML, CSS, Tailwind CSS, JavaScript)
 * 🎨 Graphic Design
+* 💹 Basic Digital Marketing
 
 ## 📚 Currently Learning
 
@@ -19,6 +20,7 @@ Besides designing, I also enjoy exploring front-end development, AI-powered tool
 * 🎬 Motion Design for UI
 * 🤖 AI for Design & Productivity
 * 💻 React
+* 💹 Digital Marketing
 
 ## 🌐 Portfolio
 
